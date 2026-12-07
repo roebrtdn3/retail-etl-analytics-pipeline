@@ -1,0 +1,17 @@
+# Virtual Environments & Secrets
+.venv/
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Data & Spreadsheets
+data/
+*.xlsx
+*.xls
+*.csv
+
+# OS & Editor Files
+.DS_Store
+.vscode/
