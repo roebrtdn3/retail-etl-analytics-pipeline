@@ -53,3 +53,7 @@ def extract_all_files(raw_dir: Path):
             csv_df["source_sheet"] = "CSV"
             frames.append(csv_df)
             print(f" -> {len(csv_df):,} rows")
+            
+    raw_df = pd.concat(frames, ignore_index=True)
+    print(f"[EXTRACT] Total raw rows extracted across {len(supported_files)} file(s): {len(raw_df):,}")
+    return raw_df, len(supported_files)
